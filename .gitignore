@@ -4,3 +4,15 @@ node_modules/
 !.env.example
 dist/
 .DS_Store
+
+# Local Code0 work records
+/.code0/
+/OPS_TRACK_PLAN.md
+
+# Local MongoDB data
+*.wt
+WiredTiger*
+mongod.lock
+storage.bson
+diagnostic.data/
+journal/
